@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: home
 title: "Zapret"
 excerpt: "All about Zapret and OpenWrt"
 ---

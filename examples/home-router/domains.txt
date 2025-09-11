@@ -1,0 +1,64 @@
+# Common domains for home router setup
+# Social media and entertainment sites typically blocked
+
+# Social Media
+facebook.com
+www.facebook.com
+m.facebook.com
+instagram.com
+www.instagram.com
+twitter.com
+www.twitter.com
+x.com
+www.x.com
+tiktok.com
+www.tiktok.com
+
+# Video Streaming
+youtube.com
+www.youtube.com
+m.youtube.com
+youtu.be
+netflix.com
+www.netflix.com
+hulu.com
+www.hulu.com
+twitch.tv
+www.twitch.tv
+vimeo.com
+www.vimeo.com
+
+# News and Information
+reddit.com
+www.reddit.com
+bbc.com
+www.bbc.com
+cnn.com
+www.cnn.com
+wikipedia.org
+en.wikipedia.org
+
+# Communication
+discord.com
+www.discord.com
+telegram.org
+web.telegram.org
+whatsapp.com
+web.whatsapp.com
+zoom.us
+www.zoom.us
+
+# File Sharing
+dropbox.com
+www.dropbox.com
+drive.google.com
+onedrive.live.com
+
+# Gaming
+steam.com
+store.steampowered.com
+twitch.tv
+www.twitch.tv
+
+# Add your own domains below this line
+# example.com
